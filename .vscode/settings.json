@@ -1,0 +1,11 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+  "eslint.validate": ["javascript"],
+  "xml.downloadExternalResources.enabled": true,
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "eslint.format.enable": true,
+  "prettier.tabWidth": 4,
+  "compile-hero.disable-compile-files-on-did-save-code": false
+}

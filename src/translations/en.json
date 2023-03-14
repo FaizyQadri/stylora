@@ -1,0 +1,273 @@
+{
+  "Login": {
+    "loginTitle": "Log in",
+    "emailPlaceHolder": "Enter your email",
+    "passwordPlaceHolder": "Enter your password",
+    "forgotPasswordText": "Forgot your password",
+    "browseButtonText": "Browse",
+    "or": "or"
+  },
+  "JoinUs": {
+    "joinUsTitle": "Join Us",
+    "enterNamePlaceHolder": "Enter your name",
+    "enterNumberPlaceHolder": "Enter your mobile number",
+    "enterEmailPlaceHolder": "Enter your email id",
+    "enterPasswordPlaceHolder": "Enter password here",
+    "iAgreeText": "I agree to the",
+    "termsAndCondition": "Terms & Conditions",
+    "privacyPolicy": "Privacy Policy",
+    "and": "and"
+  },
+  "MainStack": {
+    "editAddress":"Edit Address",
+    "updateAddress": "Update Address",
+    "addAddress": "Add Address",
+    "selectAddress": "Select Address",
+    "myAddress": "My Address",
+    "myOrder": "My Order",
+    "orderDetails": "Order Details",
+    "changePassword": "Change Password",
+    "offers": "Offers",
+    "previewConfirm": "Preview Confirmation",
+    "forgetPassword": "Forget Paswword"
+  },
+  "Home": {
+    "brands": "Brands",
+    "exploreBrands": "Explore 100 + brands ",
+    "popularCategories": "Popular in Categories",
+    "exploreCategory": "Explore What we offer",
+    "onTimeDelivery": "On time delivery",
+    "securePayment": "Secure Payment",
+    "easyReturn": "Easy Return",
+    "searchPlaceHolder": "Search for products, brands..",
+    "logoHeading": "ADUZ FASHION",
+    "seeAll": "See All"
+  },
+  "Categories": {
+    "moreProducts": "More than 7000+ products to choose from ",
+    "noCategories": "No Categories Found"
+  },
+  "WishList": {
+    "wishList": "WishList",
+    "emptyWishListText": {
+      "text1": "Your Wishlist is Empty !",
+      "text2": "Explore more and shorlist some items"
+    },
+    "off": "off",
+    "goToBag": "Go to Bag",
+    "addToBag": "Add to Bag"
+  },
+  "MyBag": {
+    "myBagTitle": "My Bag",
+    "noItemsInBag": "You have no items in your \nshopping bag",
+    "checkout": "Proceed to Checkout",
+    "add": "Add ",
+    "getFreeDelivery": "more to get free delivery",
+    "applyCoupon": "Apply Coupon %",
+    "congrats": "Congratulations! Your order is eligible for free delivery",
+    "selectQty": "Select Quantity",
+    "done": "Done"
+  },
+  "Settings": {
+    "pages": {
+      "myOrders": "My Orders",
+      "myAddress": "My Address",
+      "offers": "Offers",
+      "changePass": "Change Password",
+      "whoWeAre": "Who We Are",
+      "help": "Help and Support",
+      "terms": "Terms and Condition",
+      "privacy": "Privacy Policy",
+      "delAcc": "Delete Account"
+    }
+  },
+  "Products": {
+    "noData": "No Data Found",
+    "brands": "Brands",
+    "discount": "Discount",
+    "price": "Price",
+    "categories": "Categories",
+    "sub_categories": "Subcategories",
+    "sort": "Sort",
+    "category": "Category",
+    "filter": "Filter",
+    "filterProducts": "Filter Products",
+    "reset": "RESET",
+    "apply": "APPLY"
+  },
+  "Brands": {
+    "brands": "Brands",
+    "serachByBrand": "Search by Brand Name",
+    "noData": "No Data Found"
+  },
+  "SelectAddress": {
+    "noAddress": "No Address Found",
+    "default": "Default"
+  },
+  "AddAddress": {
+    "errors": {
+      "enterHouseNo": "Please provide your flat no or house no",
+      "enterAreaDetails": "Please provide your area detals",
+      "enterLandmark": "Please provide landmark",
+      "enterPincode": "Please enter your pincode",
+      "pincodeLenErr": "The pincode must be 6 digits",
+      "enterCity": "Please enter your city name",
+      "selectState": "Please select your state"
+    },
+    "enterAddressName": "Enter Address Name",
+    "enterMobileNo": "Enter your mobile number",
+    "enterHouseNo": "Flat number, Building name",
+    "enterLocality": "Locality, Area, Street",
+    "enterLandmark": "Landmark",
+    "pincode": "Pincode",
+    "cityName": "City",
+    "state": "State",
+    "setDefaultAddress": "Set the address as default",
+    "addAddressBtn": "Add Address",
+    "updateAddressBtn": "Update Address"    
+  },
+  "ProductDetail": {
+    "similarProd": "Similar Products",
+    "prodDetails": "Product Details",
+    "youMayLike": "You May Also Like",
+    "more": "more",
+    "less": "less",
+    "priceInclusive": "Price inclusive of all taxes",
+    "prodDescript": "Product Description "
+  },
+  "Slider": {},
+  "SearchProducts": {
+    "isEmpty": "Sorry we couldn't find any matching \ndata for your search",
+    "recentSerach": "Recent Search",
+    "clearAll": "Clear All",
+    "search": "Search for products..."
+  },
+  "MyOrders": {
+    "myOrdersSummary": "Showing Results from past 6 months",
+    "noOrderFound": "No Orders Found",
+    "delivery": "Delivery :",
+    "orderId": "Order Id :",
+    "filterByTime": "Filter By Time",
+    "orderStatus": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "outForDelivery": "Out For Delivery",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "timeFilter": {
+      "last7Days": "Last 7 Days",
+      "last1Month": "Last 1 Month",
+      "last6Months": "Last 6 Months",
+      "anytime": "Anytime"
+    }
+  },
+  "OrderDetails": {
+    "orderStatus": "Order Status",
+    "estTime": "Estimated Delivery in 5-7 Business Days",
+    "shipAddress": "Shipping Address",
+    "order_track_status": {
+      "created": "Created",
+      "dispatched": "Dispatched",
+      "on_the_way": "On the Way",
+      "delivered": "Delivered"
+    },
+    "reorder": "Reorder"
+  },
+  "UserGeneralInfo": {},
+  "EditUserProfile": {
+    "enterUserName": "Enter your name",
+    "updateUserName": "Update"
+  },
+  "ChangePassword": {
+    "currPassErr": "Current password field can't be empty",
+    "newPassErr": "New password field can't be empty",
+    "confirmPassErr": "Confirm password field can't be empty",
+    "enterCurrentPasswordPlaceholder": "Enter your current password",
+    "enterNewPasswordPlaceholder": "Enter your new password",
+    "enterConfirmPasswordPlaceholder": "Confirm your new password",
+    "changePasswordBtn": "Change Password"
+  },
+  "ForgetPaswword": {
+    "enterEmail": "Enter your email id here",
+    "proceed": "Proceed"
+  },
+  "Offers": {
+    "unlock": "UNLOCK OFFERS",
+    "termsNcond": "Terms and Condition",
+    "off": "OFF!",
+    "minPurchase": "On minimum purchase of ",
+    "maxDisc": "Max Discount : ",
+    "code": "Code : ",
+    "view": "ViewT&C",
+    "expiry": "Expiry : ",
+    "apply": "Apply"
+  },
+  "Payment": {
+    "orderSummary": "Order Summary",
+    "payMethods": "Payment Methods",
+    "shipAddress": "Shipping Address",
+    "country_code": "+91",
+    "changeAddress": "Change Address",
+    "selectAddress": "Select Address",
+    "congrats": "Congratulations !",
+    "orderSuccessfully": "Your Order has been placed Successfully",
+    "orderId": "Order Id : ",
+    "forMoreDetails": "For more details, check my orders section",
+    "myOrders": "My Orders",
+    "online": "Pay by Debit/Credit Card/NetBanking/Wallets",
+    "cash": "Cash On Delivery",
+    "proceedPay": "Proceed to Payment"
+  },
+  "DialogueBox": {
+    "loginAppTitle": "Please login !!!",
+    "loginAppMsg": "This action requires login . Please login and continue .",
+    "logoutApp": "Are you sure you really want to logout from the app ?",
+    "delAcc": "Are you sure you really want to delete your account ?",
+    "delAccMsg": "Delete action will clear your all the data from this app",
+    "delAddress": "Are you sure you really want to delete this address ?",
+    "delFromBagTitle": "Are you sure you really want to delete this item from my bag ?",
+    "delFromBagMsg": "Your are about delete an item from my bag",
+    "delWishList": "Are you sure you really want to delete this item from wishlist ?",
+    "delWishListMsg": "Your are about delete an item from wishlist",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "Common": {
+    "errors": {
+      "enterEmail": "Please enter email id",
+      "invalidEmail": "Please enter valid email id",
+      "enterPassword": "Please enter your password",
+      "invalidPass": "Invalid password entered please check the password",
+      "enterUserName": "Please provide username",
+      "usernameLengthErr": "Username can contain only 15 characters",
+      "enterPhoneNumber": "Please provide your contact details",
+      "invalidPhoneNumber": "Please provide a valid phone number",
+      "passwordLengthErr": "Password must be atleast of 8 character",
+      "agreeTermsErr": "Please agree to our terms & conditions and privacy policy",
+      "noData": "No Data Found"
+    },
+    "appVersion": "App version v",
+    "billing": "Billing",
+    "billingData": {
+      "bagTotal": "Bag Total",
+      "productDisc": "Product Discount",
+      "couponDisc": "Coupon Discount",
+      "deliveryCharges": "Delivery Charges",
+      "grandTotal": "Grand Total"
+    },
+    "orderId": "Order Id :",
+    "off": "off",
+    "none": "none",
+    "color": "Color",
+    "size": "Size :",
+    "qty": "Qty :",
+    "goToBag": "Go to Bag",
+    "addToBag": "Add to Bag",
+    "items": "items",
+    "outOfStock": "Out of Stock",
+    "bagItems": "Bag Items : "
+  }
+}

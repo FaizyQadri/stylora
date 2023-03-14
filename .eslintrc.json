@@ -1,0 +1,28 @@
+{
+  "env": {
+    "es2021": true,
+    "node": true
+  },
+  "extends": ["eslint:recommended", "plugin:react/recommended"],
+  "parserOptions": {
+    "ecmaFeatures": {
+      "jsx": true
+    },
+    "ecmaVersion": "latest",
+    "sourceType": "module"
+  },
+  "plugins": ["react"],
+  "rules": {
+    "indent": ["error", 4],
+    "linebreak-style": 0,
+    "quotes": ["error", "single"],
+    "semi": ["error", "always"],
+    "prettier/prettier": "off",
+    "react/self-closing-comp": "error",
+    "react/no-multi-comp": "error",
+    "react/jsx-pascal-case": "error",
+    "react/jsx-closing-tag-location": "warn",
+    "react/jsx-wrap-multilines": "warn",
+    "no-extra-boolean-cast":"off"
+  }
+}

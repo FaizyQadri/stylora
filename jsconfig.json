@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@src/*": ["./src"],
+      "@assets/*": ["./src/assets/*"],
+      "@components/*": ["./src/components/*"],
+      "@constants/*": ["./src/constants/*"],
+      "@routes/*": ["./src/routes/*"],
+      "@screens/*": ["./src/screens/*"],
+      "@styles/*": ["./src/styles/*"],
+      "@textinputs/*": ["./src/components/TextInput/*"],
+      "@button/*": ["./src/components/Button/*"],
+      "@translations/*": ["./src/translations/*"],
+      "@redux/*": ["./src/redux/*"],
+      "@providers/*": ["./src/providers/*"],
+      "env-config": ["./src/env-config/config.js"],
+      "@services/*": ["./src/services/*"],
+      "@api/*": ["./src/api/*"],
+      "@storage/*": ["./src/storage/*"]
+    }
+  }
+}

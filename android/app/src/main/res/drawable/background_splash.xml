@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:autoMirrored="true">
+    <item android:drawable="@android:color/white" />
+    <item
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:width="210dp"
+        android:height="320dp"
+        android:gravity="center">
+        <layer-list>
+            <item
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawable="@drawable/splash_logo"
+                android:gravity="fill">
+                <bitmap
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="fill"
+                    android:src="@drawable/splash_logo" />
+            </item>
+        </layer-list>
+    </item>
+    <item
+        android:bottom="80dp"
+        android:gravity="bottom">
+        <layer-list>
+            <item
+                android:width="120dp"
+                android:height="20dp"
+                android:drawable="@drawable/bottom_logo"
+                android:gravity="center_horizontal">
+                <bitmap
+                    android:gravity="center_horizontal"
+                    android:src="@drawable/bottom_logo" />
+            </item>
+        </layer-list>
+    </item>
+    <item
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawable="@drawable/splash_background"
+        android:gravity="fill">
+        <bitmap
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="fill"
+            android:src="@drawable/splash_background" />
+    </item>
+
+</layer-list>

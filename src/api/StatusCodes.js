@@ -1,0 +1,3 @@
+const SUCCESS_CODE = '1';
+const FAILURE_CODE = '0';
+export {SUCCESS_CODE,FAILURE_CODE};
